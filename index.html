@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Martha Gray Interior Design</title>
+  <meta name="description" content="Martha Gray Interior Design – residential interior design. Website coming soon.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #ead6d3; /* muted plaster rose */
+      --text: #1c1c1c;
+      --muted: #666;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    header {
+      padding: 4rem 2rem 2rem;
+      text-align: center;
+    }
+
+    h1 {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 2.4rem;
+      font-weight: 400;
+      margin-bottom: 1rem;
+    }
+
+    header p {
+      font-size: 0.95rem;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+    }
+
+    .gallery {
+      max-width: 1100px;
+      margin: 3rem auto;
+      padding: 0 1.5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      border-radius: 2px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 3rem 1.5rem 2rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: inherit;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Martha Gray Interior Design</h1>
+    <p>Residential interior design. Website coming soon.</p>
+  </header>
+
+  <section class="gallery">
+    <img src="image-01.jpg" alt="Living room, St Pauls Road">
+    <img src="image-02.jpg" alt="Dining room, St Pauls Road">
+    <img src="image-03.jpg" alt="Kitchen, St Pauls Road">
+    <img src="image-04.jpg" alt="Hall and stair, St Pauls Road">
+    <img src="image-05.jpg" alt="Primary bedroom, St Pauls Road">
+    <img src="image-06.jpg" alt="Child's bedroom, St Pauls Road">
+    <img src="image-07.jpg" alt="Living room detail, St Pauls Road">
+    <img src="image-08.jpg" alt="Study, St Pauls Road">
+  </section>
+
+  <footer>
+    <p>For enquiries:</p>
+    <p>
+      <a href="tel:+447855955390">07855 955390</a><br>
+      <a href="mailto:martha.al.gray@gmail.com">martha.al.gray@gmail.com</a>
+    </p>
+    <br>
+    © <span id="year"></span> Martha Gray
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
